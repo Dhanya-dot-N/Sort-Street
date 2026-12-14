@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sort Street</title>
+<style>
+  html,body{margin:0;height:100%;overflow:hidden;background:#bfe3f5;font:15px system-ui,sans-serif;color:#16241c}
+  .box{position:fixed;background:#fffdf6ee;border-radius:12px;padding:10px 14px;box-shadow:0 3px 12px #0003}
+  #hud{top:12px;left:12px;font-weight:700}
+  #bag{top:12px;right:12px;min-width:180px}
+  #guide{left:12px;bottom:12px;max-width:420px}
+  #guide small{display:block;opacity:.6;margin-top:4px}
+  #prompt{left:50%;bottom:130px;transform:translateX(-50%);font-weight:700;white-space:nowrap}
+  #screen{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#0f2b1dcc}
+  #card{background:#fffdf6;border-radius:18px;padding:28px 34px;max-width:440px;text-align:center}
+  h1{margin:0 0 8px}
+  button{font:700 16px system-ui;background:#1f7a46;color:#fff;border:0;border-radius:10px;padding:12px 28px;cursor:pointer}
+  [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div id="hud" class="box"></div>
+<div id="bag" class="box"></div>
+<div id="guide" class="box"><span id="say">Namaskara! Clean up the street and put each thing in the right bin.</span><small id="src"></small></div>
+<div id="prompt" class="box" hidden></div>
+<div id="screen"><div id="card">
+  <h1 id="title">Sort Street</h1>
+  <p id="text">Four bins: Wet, Dry, Sanitary, Special Care. Pick up litter, shop at the supermarket, eat at the restaurant, and bin everything before time runs out.</p>
+  <p><b>WASD / arrows</b> move · <b>E</b> use · <b>Q</b> switch item</p>
+  <button id="go">Start</button>
+</div></div>
+<script type="module" src="game.js"></script>
+</body>
+</html>
